@@ -1,0 +1,33 @@
+.border{
+    border: 2px solid whitesmoke;
+    margin:3px;
+    
+ }
+ .flex{
+    display: flex;
+ }
+ .jus-center{
+    justify-content: center;
+ }
+ .align-center{
+    align-items: center;
+ }
+ .bg-black{
+    background-color: black;
+    color: white;
+ }
+ .invert{
+    filter: invert(1);
+ }
+ .bg-gray{
+    background-color: #121212;
+    color:white;
+ }
+ .rounded{
+    border: 2px solid gray;
+    margin:3px;
+    border-radius:7px;
+}
+.p1{
+    padding:7px;
+}
