@@ -2,10 +2,10 @@
     margin:0;
     padding:0;
 }
-/* body{
+body{
     background-color: #000000;
     color: #ffffff;
-} */
+}
  .left{
     width:25vw;
     padding:10px;
@@ -22,13 +22,174 @@
     padding-top:10px;
     font-weight:bold;
  }
+ .library{
+    min-height: 80vh;
+    position: relative;
+ }
 .yl {
     width: 17px;
     display: flex;
     align-items: center;
     gap: 10px;
-    padding-top: 23px 40px;
-    font-size: 12px;
+    padding: 23px 40px;
+    padding-left: 0px;
+    font-size: 15px;
     font-weight: bold;
     white-space: nowrap;
 }
+
+.footer{
+    display:flex;
+    font-size:10px;
+    gap:7px;
+    position:absolute;
+    bottom:0;
+    padding:10px 0;
+}
+.footer a{
+    text-decoration:none;
+    color:whitesmoke;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+    margin:4px;
+}
+
+
+.prev,.next{
+    background-color:transparent;
+    border:none;
+    color:white;
+    font-size:25px;
+    cursor:pointer;
+    padding-right:10px;
+}
+
+.playlists{
+    padding:10px;
+}
+ .card{
+   height:210px;
+    width:175px;
+    padding:7px;
+    background-color:#252525;
+    border-radius:5px;
+    position:relative;
+}
+.card h2{
+    font-size:20px;
+}
+.card p{
+    font-size:14px;
+}
+.card>*{
+    padding-top:5px;
+}
+.card img{
+    width:100%;
+    object-fit:contain;
+    border-radius:7px;
+    height:67%;
+}
+
+.cardCont{
+    margin:15px;
+    display:flex;
+    gap:10px;
+   flex-wrap:wrap;
+    padding-bottom:10px;
+    overflow-y:scroll;
+    max-height: 80vh;
+    scrollbar-width: thin;
+}
+
+.play {
+    width: 20px;
+    height: 20px;
+    background-color: #1fdf64;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding:7px;
+    position: absolute;
+    top:170px;
+    right: 15px;
+    opacity:0;
+    transition: opacity 1s ease;
+}
+
+.play img {
+    width: 15px;
+    height: 15px;
+    filter: brightness(0);
+    opacity: 1;
+}
+
+.card:hover .play {
+    opacity: 1;
+    top:110px;
+}
+.buttons>*{
+    margin:0 12px;
+}
+.signup{
+    font-weight:bold;
+    background-color: #000000;
+    color:grey;
+    border-radius:15px;
+    padding:5px;
+    border:0px;
+    font-size:16px;
+}
+.signup:hover{
+    font-size:17px;
+    color:white;
+    cursor:pointer;
+}
+
+.login{
+    background-color:white;
+    color:black;
+    border-radius:15px;
+    padding:5px;
+    border:0px;
+    font-size:16px;
+    width:70px;
+    cursor:pointer;
+}
+.login:hover{
+    font-size:17px;
+   font-weight:bold;
+}
+/* Scrollbar width */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Scrollbar background */
+::-webkit-scrollbar-track {
+    background: #121212;
+}
+
+/* Scrollbar thumb */
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 10px;
+}
+
+/* Hover effect */
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #333 #121212;
+}
+

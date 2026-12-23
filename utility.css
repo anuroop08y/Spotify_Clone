@@ -1,5 +1,5 @@
 .border{
-    border: 2px solid whitesmoke;
+    border: 2px solid black;
     margin:3px;
     
  }
@@ -24,7 +24,7 @@
     color:white;
  }
  .rounded{
-    border: 2px solid gray;
+    border: 2px solid black;
     margin:3px;
     border-radius:7px;
 }
